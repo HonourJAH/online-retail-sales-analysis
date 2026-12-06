@@ -12,26 +12,26 @@ Figures are net of returns unless stated, and every query result was reconciled 
 
 | Business question | What the data shows | Key figures |
 |---|---|---|
-| Sales and returns | Returns are a small part of sales | Gross sales 10,001,566.12; returns 230,247.96; net sales 9,771,318.16; return rate 2.30% |
-| Seasonality | Sales climb from September to a November peak, consistent with pre-Christmas demand (cause not in the data) | Sep 1,011,339.74; Oct 1,061,701.22; Nov 1,427,124.54; earlier months 480K to 760K; Dec 2011 has 9 days only |
-| Countries | One market dominates | United Kingdom 8,281,390.36 (84.75%); next five countries 10.86% together |
-| Products | Revenue is spread widely; revenue and volume rankings differ | Top product 164,459.49 (Regency cakestand); top 10 products 8.18% of net sales; most units 56,427 (popcorn holder) |
-| Returns by product | Counting lines, not units, gives the reliable ranking | Overall line return rate 1.66% (8,666 of 522,535); top products 10.71% to 16.23%; one cancellation of 9,360 units would have shown 99.10% |
-| Customers and orders | A few very large orders lift the average | 4,333 customers; 19,771 orders; average 505.87; median 302.20; largest 52,940.94; 6.9% of orders have no customer ID |
-| Concentration | A small core group brings in half of identified revenue | 234 customers (5.4%) bring in half; top 10% (437) bring in 60.36%; top customer 3.37% |
-| Busiest times | Midweek midday; no Saturday orders in the data | Thursday 4,209 orders; Sunday 2,203; noon peak 3,205; 10:00 to 15:59 is about 78% of orders |
-| RFM segments | Champions carry the revenue | Champions 816 customers (18.8%) bring in 63.2% (5,366,220.79); Lost 847 customers (19.5%) bring in 5.2%; At Risk 20 customers |
+| Sales and returns | Returns are a small part of sales | Gross sales: 10,001,566.12; returns: 230,247.96; net sales: 9,771,318.16; return rate: 2.30% |
+| Seasonality | Sales climb from September to a November peak, consistent with pre-Christmas demand (cause not in the data) | Sep: 1,011,339.74; Oct: 1,061,701.22; Nov: 1,427,124.54; earlier months: 480K to 760K; Dec 2011 has 9 days only |
+| Countries | One market dominates | United Kingdom: 8,281,390.36 (84.75%); next five countries: 10.86% together |
+| Products | Revenue is spread widely; revenue and volume rankings differ | Top product: 164,459.49 (Regency cakestand); top 10 products: 8.18% of net sales; most units: 56,427 (popcorn holder) |
+| Returns by product | Counting lines, not units, gives the reliable ranking | Overall line return rate: 1.66% (8,666 of 522,535); top products: 10.71% to 16.23%; one cancellation of 9,360 units would have shown 99.10% |
+| Customers and orders | A few very large orders lift the average | 4,333 customers; 19,771 orders; average: 505.87; median: 302.20; largest order: 52,940.94; 6.9%(1,371) of orders have no customer ID |
+| Concentration | A small core group brings in half of identified revenue | 234 customers (5.4%) bring in half; top 10% (437) bring in 60.36%; top customer: 3.37% |
+| Busiest times | Midweek midday; no Saturday orders in the data | Thursday: 4,209 orders; Sunday: 2,203 orders; noon peak: 3,205 orders; 10:00 to 15:59 is about 78% of orders |
+| RFM segments | Champions carry the revenue | Champions: 816 customers (18.8%) bring in 63.2% (5,366,220.79); Lost: 847 customers (19.5%) bring in 5.2%; At Risk: 20 customers |
 | Retention | Few new customers return the next month, and retention then holds steady | 14.8% to 23.5% return next month (Jan to Oct 2011 cohorts); 21.7% to 26.8% still active after six months |
 
 ## What should change
 
 | Recommendation | Who would act | Evidence | Limit |
 |---|---|---|---|
-| Investigate the most-returned products (mostly glass and ceramic items) and start recording return reasons | Merchandising and purchasing | Overall line return rate 1.66%; ceramic cake stand 16.23%, red retrospot teapot 14.48%, small glass cloche 12.16% | The data has no return reasons, so the cause is unknown |
-| Plan order picking and customer support around Thursday and 10:00 to 15:59 | Operations | Thursday 4,209 orders; about 78% of orders between 10:00 and 15:59; no Saturday orders | Times as recorded; time zone not stated |
-| Protect Champions with a dedicated contact, and send a win-back offer to At Risk customers | Marketing and sales | Champions 816 customers, 63.2% of identified revenue; At Risk 20 frequent buyers, 36,911.22 revenue | Segment rules are my judgement; 13 months of data |
+| Investigate the most-returned products (mostly glass and ceramic items) and start recording return reasons | Merchandising and purchasing | Overall line return rate: 1.66%; ceramic cake stand: 16.23%, red retrospot teapot: 14.48%, small glass cloche: 12.16% | The data has no return reasons, so the cause is unknown |
+| Plan order picking and customer support around Thursday and 10:00 to 15:59 | Operations | Thursday: 4,209 orders; about 78% of orders between 10:00 and 15:59; no Saturday orders | Times as recorded; time zone not stated |
+| Protect Champions with a dedicated contact, and send a win-back offer to At Risk customers | Marketing and sales | Champions: 816 customers, 63.2% of identified revenue; At Risk: 20 frequent buyers, 36,911.22 revenue | Segment rules are my judgement; 13 months of data |
 | Follow up with new customers within their first month | Marketing | Only 14.8% to 23.5% buy again the next month | The effect of a follow-up is untested |
-| Set delivery thresholds and order targets near the median order, not the average | Sales and pricing | Median 302.20 against average 505.87 | Based on gross order value |
+| Set delivery thresholds and order targets near the median order, not the average | Sales and pricing | Median, 302.20 against average, 505.87 | Based on gross order value |
 
 ## Dashboard
 
