@@ -150,7 +150,6 @@ online-retail-sales-analysis/
 │   ├── 09_build_product_lookup.sql
 │   ├── 10_validate_product_lookup.sql
 │   └── 11_export_dashboard_tables.sql
-│
 ├── .gitignore
 └── README.md
 ```
