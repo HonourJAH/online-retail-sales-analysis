@@ -104,11 +104,55 @@ The data is never modified in place. Each layer is built from the one before it,
 ## Repository structure
 
 ```
-sql/            numbered pipeline scripts, run in order (01 to 11)
-sql/analysis/   one script per business question (q01 to q10)
-dashboard/      Power BI file, PDF export, screenshot and the summary tables it reads
-data/           instructions for the dataset (the CSV itself is not committed)
-docs/           decision log and full findings
+online-retail-sales-analysis/
+│
+├── dashboard/
+│   ├── data/
+│   │   ├── country_sales.csv
+│   │   ├── kpi_summary.csv
+│   │   ├── monthly_sales.csv
+│   │   ├── product_sales.csv
+│   │   └── rfm_segments.csv
+│   │
+│   ├── online_retail_dashboard.pbix
+│   ├── online_retail_dashboard.pdf
+│   ├── overview.png
+│   └── README.md
+│
+├── data/
+│   └── README.md
+│
+├── docs/
+│   ├── decision-log.md
+│   └── findings.md
+│
+├── sql/
+│   ├── analysis/
+│   │   ├── q01_gross_returns_net_sales.sql
+│   │   ├── q02_monthly_net_sales_trend.sql
+│   │   ├── q03_net_sales_by_country.sql
+│   │   ├── q04_top_products.sql
+│   │   ├── q05_product_return_rate.sql
+│   │   ├── q06_customers_and_order_value.sql
+│   │   ├── q07_revenue_concentration.sql
+│   │   ├── q08_busiest_days_and_hours.sql
+│   │   ├── q09_rfm_segmentation.sql
+│   │   └── q10_cohort_retention.sql
+│   │
+│   ├── 01_load_raw.sql
+│   ├── 02_profile_raw.sql
+│   ├── 03_build_staging.sql
+│   ├── 04_profile_staging.sql
+│   ├── 05_build_flagged.sql
+│   ├── 06_validate_flagged.sql
+│   ├── 07_build_clean.sql
+│   ├── 08_validate_clean.sql
+│   ├── 09_build_product_lookup.sql
+│   ├── 10_validate_product_lookup.sql
+│   └── 11_export_dashboard_tables.sql
+│
+├── .gitignore
+└── README.md
 ```
 
 ## How to reproduce
@@ -127,4 +171,4 @@ docs/           decision log and full findings
 
 ## Author
 
-Michael Onojah ([@HonourJAH](https://github.com/HonourJAH))
+Friday Onojah. GitHub: [HonourJAH](https://github.com/HonourJAH). LinkedIn: [linkedin.com/in/friday-onojah-9a5698219](https://www.linkedin.com/in/friday-onojah-9a5698219).
